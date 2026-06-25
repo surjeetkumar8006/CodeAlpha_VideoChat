@@ -1,5 +1,9 @@
 # NexusMeet - Secure Conferencing & Collaboration
 
+## 🔗 Live Demo
+Visit the live, production-deployed backend API & WebSocket server here:
+👉 **[NexusMeet Live API](https://codealpha-videochat.onrender.com)**
+
 NexusMeet is a production-grade web conferencing application featuring JWT security, simulated WebRTC video streams, interactive camera/microphone toggles, screen share simulations, a collaborative real-time whiteboard canvas, encrypted chat messaging, base64 file sharing, and a meeting summary transcript downloader.
 
 ## 🚀 Key Features
