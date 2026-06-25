@@ -23,8 +23,8 @@ import {
   Download
 } from 'lucide-react';
 
-const API_URL = 'http://localhost:5003/api';
-const SOCKET_URL = 'http://localhost:5003';
+const API_URL = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api` : 'http://localhost:5003/api';
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || import.meta.env.VITE_API_URL || 'http://localhost:5003';
 
 function App() {
   // Auth states
